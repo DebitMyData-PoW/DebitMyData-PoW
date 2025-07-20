@@ -25,6 +25,7 @@ Era	Total Coins Mined	Cumulative Supply
 3	21,000,000	63,000,000
 4	21,000,000	84,000,000
 ...	...	...
+
 🧠 3. The Math Behind the System
 Assuming the difficulty algorithm adjusts similarly to Bitcoin and block rewards halve over time within each era, the system could look like:
 
@@ -95,7 +96,9 @@ text
 [ Era N+1 Begins: +21M DMD Available ]
         ↓
 [ Cycle Continues Infinitely ] 
+
 🙌 Why It Matters
+
 Philosophical Impact: Aligns economic systems with human potential and ethical data ownership.
 
 Financial Inclusion: Moves wealth generation away from fixed scarcity models to inclusive participation.
@@ -109,5 +112,5 @@ DebitMyData PoW isn’t just a cryptocurrency. It’s a new economic narrative�
 
 It brings forth a post-scarcity framework for how we think about money, data, and worth in the digital age.
 
-Would you like a more technical breakdown (whitepaper-style), or should I focus more on philosophy and societal alignment?
+
 
