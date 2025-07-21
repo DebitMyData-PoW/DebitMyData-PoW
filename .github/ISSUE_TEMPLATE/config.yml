@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: DebitMyData PoW Security Policy
+    url: https://github.com/debitmydata/debitmydata/blob/master/SECURITY.md
+    about: View security policy
+  - name: DebitMyData PoW Developers
+    url: https://bitcoincore.org
+    about: DebitMyData PoW homepage
