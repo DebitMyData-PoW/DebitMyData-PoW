@@ -1,5 +1,5 @@
 # DebitMyData-PoW
-The DebitMyData Proof-of-Work (PoW) cryptocurrency, as introduced by Preska Thomas, is based on a unique philosophical and economic design rooted in the concept that human energy never ends. This contrasts traditional cryptocurrencies like Bitcoin, which have a strict supply cap. Here's a breakdown of what it is, how it works mathematically, its significance, and the concept of the Human Energy Grid.
+The DebitMyData Proof-of-Work (PoW) cryptocurrency, as introduced by Preska Thomas the Satoshi Nakamoto of NFT technology-PoS, is based on a unique philosophical and economic design rooted in the concept that human energy never ends. This contrasts traditional cryptocurrencies like Bitcoin, which have a strict supply cap. Here's a breakdown of what it is, how it works mathematically, its significance, and the concept of the Human Energy Grid.
 
 🌐 1. Overview of DebitMyData PoW Cryptocurrency
 ⛏ Built on Proof-of-Work
